@@ -41,20 +41,6 @@
 --   cmp.setup.buffer({ sources = sources })
 -- end
 
-vim.keymap.set("n", "<leader>mf", function()
-  local input = vim.fn.input("Markdown path to create: ")
-  require("custom.markdown_utils").create_markdown_file(input)
-end, { desc = "Create Markdown file recursively" })
-
-local map = vim.keymap.set
-local opts = { noremap = true, silent = true }
--- Bold: ***text***
-map("v", "<leader>mb", 'c**<C-r>"**<Esc>', opts)
--- Italic: *text*
-map("v", "<leader>mi", 'c*<C-r>"*<Esc>', opts)
--- BoldItalic: ***text***
-map("v", "<leader>mB", 'c***<C-r>"***<Esc>', opts)
-
 -- diffView
 vim.keymap.set("n", ",hh", "<cmd>DiffviewFileHistory<cr>", { desc = "Repo history" })
 --

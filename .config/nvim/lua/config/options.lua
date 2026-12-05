@@ -5,3 +5,9 @@
 -- impersonate_nvim_cmp = true
 local opt = vim.opt
 opt.wrap = true
+
+vim.filetype.add({
+  extension = {
+    wesl = "wgsl",
+  },
+})

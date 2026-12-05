@@ -91,13 +91,28 @@ hl.window_rule({
 	name = "Rydz Tools",
 	match = { class = "Tk" },
 	float = true,
-	size = { 800, 800 },
+	size = { 1000, 1000 },
 	center = true,
 })
 hl.window_rule({
 	name = "rydz_ecs 3D Demo",
-	match = { class = "main", title = "rydz_ecs 3D Demo" },
+	match = { class = "main", title = ".*rydz_ecs 3D Demo.*" },
 	float = true,
 	-- size = { 800, 800 },
 	center = true,
+})
+hl.window_rule({
+	name = "athmosphere",
+	match = { class = "atmosphere-app", title = "granite" },
+	float = true,
+	center = true,
+})
+hl.window_rule({
+	name = "Star Stable",
+	match = { class = "ssoclient.exe", title = "Star Stable" },
+	-- float = true,
+	-- size = { 800, 800 },
+	-- center = true,
+	-- maximize = true,
+	fullscreen = true,
 })

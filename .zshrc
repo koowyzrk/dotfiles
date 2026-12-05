@@ -1,16 +1,7 @@
 export ZSH="$HOME/.oh-my-zsh"
 export ZSH_CUSTOM="$HOME/.config/zsh"
 
-# Set name of the theme to load --- if set to "random", it will
-# load a random theme each time Oh My Zsh is loaded, in which case,
-# to know which specific one was loaded, run: echo $RANDOM_THEME
-# See https://github.com/ohmyzsh/ohmyzsh/wiki/Themes
 ZSH_THEME="fishy"
-
-# Standard plugins can be found in $ZSH/plugins/
-# Custom plugins may be added to $ZSH_CUSTOM/plugins/
-# Example format: plugins=(rails git textmate ruby lighthouse)
-# Add wisely, as too many plugins slow down shell startup.
 plugins=(
   git
   sudo
@@ -37,18 +28,12 @@ export TERM=xterm-kitty
 
 export MANGOHUD_CONFIGFILE="~/.config/MangoHud/MangoHud.conf"
 export JAVA_HOME="/usr/bin/jdk-25.0.2"
-# export JAVA_HOME="/usr/bin/jdk-23"
 export PATH="$JAVA_HOME/bin:$PATH"
 export PATH="$PATH:$HOME/.dotnet"
 export PATH="$PATH:$HOME/.scripts"
 export PATH="$PATH:$HOME/.cargo/bin"
 export PATH="$PATH:/opt/cuda/bin"
 
-# Example aliases
-# alias zshconfig="mate ~/.zshrc"
-# alias ohmyzsh="mate ~/.oh-my-zsh"
-# For a full list of active aliases, run `alias`.
-# ranger
 ranger_cd() {
     local temp_file="$(mktemp -t "ranger_cd.XXXXXXXXXX")"
     
@@ -64,19 +49,10 @@ ranger_cd() {
     rm -f "$temp_file"
 }
 alias ranger='ranger_cd'
-# 
 
 alias killvpn="sudo kill $(pidof openvpn)"
 alias godot="godot --single-window"
 alias alt="$HOME/git/altserver-arch-linux/alt.sh"
-
-# The next line updates PATH for the Google Cloud SDK.
-if [ -f "$HOME/google-cloud-sdk/path.zsh.inc" ]; then . "$HOME/google-cloud-sdk/path.zsh.inc"; fi
-
-# The next line enables shell command completion for gcloud.
-if [ -f "$HOME/google-cloud-sdk/completion.zsh.inc" ]; then . "$HOME/google-cloud-sdk/completion.zsh.inc"; fi
-
-# Created by `pipx` on 2025-10-30 21:02:51
-export PATH="$PATH:$HOME/.local/bin"
+alias ts="tsuzuri"
 
 eval "$(zoxide init zsh)"

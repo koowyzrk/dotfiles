@@ -58,6 +58,7 @@ hl.bind(
 	hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"),
 	{ locked = true, repeating = true }
 )
+hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"), { locked = true })
 --- screenshot
 hl.bind(mainMod .. " + SHIFT + C ", hl.dsp.exec_cmd("grimblast copy area"), { locked = true })
 --- Screenshot a window
